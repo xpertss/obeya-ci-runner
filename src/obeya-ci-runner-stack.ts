@@ -49,7 +49,7 @@ export class ObeyaCiRunnerStack extends Stack {
     });
 
     // The only grants added to the instance role: read-only CodeArtifact for
-    // the AMI's Maven proxy token (spec 01 §6.1). The repo is public, so job
+    // the AMI's Maven proxy token. The repo is public, so job
     // code is untrusted - never widen this.
     const role = provider.grantPrincipal;
     role.addToPrincipalPolicy(new iam.PolicyStatement({
